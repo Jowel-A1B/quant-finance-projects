@@ -1,0 +1,4 @@
+numpy
+pandas
+matplotlib
+# optional, for real data: yfinance
